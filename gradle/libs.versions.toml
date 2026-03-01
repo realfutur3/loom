@@ -1,5 +1,5 @@
 [versions]
-jupiter = "5.13.4"
+jupiter = "6.0.3"
 assertj = "3.27.4"
 annotations = "26.0.2"
 scylla-driver = "4.19.0.1"
